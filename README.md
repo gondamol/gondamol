@@ -43,11 +43,18 @@ I work mainly in **R, Python, SQL, TypeScript, and Quarto**, and I care about re
   <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Stata-1A568A?style=flat-square&logoColor=white" alt="Stata" />
   <img src="https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white" alt="Quarto" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### My 2026 on GitHub
+
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/gondamol"><img src="https://git-wrapped.com/api/github/wrapped-card?username=gondamol&theme=0" alt="My 2026 GitHub Wrapped" width="100%" /></a>
 </p>
 
 ### Beyond the code
