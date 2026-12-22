@@ -24,11 +24,11 @@ I work mainly in **R, Python, SQL, TypeScript, and Quarto**, and I care about re
 
 - **[Kenya DHS Studies](https://github.com/gondamol/Kenya_DHS_Studies)**: reproducible analysis of Kenya's Demographic and Health Survey data. `R` `survey analysis`
 - **[Olympic Data Lab](https://github.com/gondamol/datacamp)** · [live dashboard](https://gondamol.github.io/datacamp/): 120 years of Olympic results through three analyses and a judo medal-probability model. `R` `Quarto` `logistic regression`
-- **[Book Sentiment Intelligence](https://github.com/gondamol/book-sentiment-analysis)**: sentiment compared across 700+ reviews in mind, wealth, health, and skills categories. `Python` `VADER` `NLP`
+- **Book Sentiment Intelligence**: sentiment compared across 700+ reviews in mind, wealth, health, and skills categories. `Python` `VADER` `NLP`
 
 **Products for Kenyan organisations**
 
-- **[GPAK Girls](https://github.com/gondamol/gpakgirls)** · [live site](https://www.gpakgirls.org): digital home for a Kenyan NGO supporting teen mothers and girls affected by sexual abuse. `Next.js` `TypeScript` `Tailwind`
+- **[GPAK Girls](https://www.gpakgirls.org)**: digital home for a Kenyan NGO supporting teen mothers and girls affected by sexual abuse. `Next.js` `TypeScript` `Tailwind`
 - **[ChamaFlow](https://github.com/gondamol/chamaflow)** · [live app](https://chamaflow-eight.vercel.app): records, contributions, payouts, and PDF statements for chamas. `TypeScript`
 - **[HustleDesk](https://github.com/gondamol/hustledesk)** · [live app](https://hustledesk-khaki.vercel.app): quotes and invoices for small businesses, with M-Pesa-ready billing. `TypeScript`
 
